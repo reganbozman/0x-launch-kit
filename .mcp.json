@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "token-terminal": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote@latest", "https://mcp.tokenterminal.net/mcp"]
+    }
+  }
+}
