@@ -1,0 +1,10 @@
+{
+  "alice_tg": {
+    "airtableUserId": "usrXXXXXXXXXXXXXX",
+    "email": "alice@example.com"
+  },
+  "bob_tg": {
+    "airtableUserId": "usrYYYYYYYYYYYYYY",
+    "email": "bob@example.com"
+  }
+}
